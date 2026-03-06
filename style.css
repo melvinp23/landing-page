@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+	margin: 0;
+	font-family: 'Roboto', sans-serif;
+}
+
+#header,
+#footer {
+	background-color: #1f2937;
+}
+
+.header-main {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	padding-top: 14px;
+	flex-wrap: wrap;
+}
+
+.header-main .logo {
+	font-size: 24px;
+	color: #faf9f8;
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 24px;
+}
+
+a {
+	text-decoration: none;
+	color: #e5e7eb;
+	font-size: 18px;
+}
+
+.hero {
+	display: flex;
+	padding: 100px 50px 100px 50px;
+	justify-content: center;
+	gap: 30px;
+}
+
+.hero-left {
+	display: flex;
+	flex-direction: column;
+	max-width: 450px;
+}
+
+.hero-left button {
+	max-width: 130px;
+	margin-top: 10px;
+	border-radius: 7px;
+	background-color: #3882f6;
+	color: #e5e7eb;
+	padding: 7px 10px;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.hero-main-text {
+	font-size: 48px;
+	color: #faf9f8;
+	font-weight: 900;
+}
+
+.hero-second-text {
+	font-size: 18px;
+	color: #e5e7eb;
+}
+
+.hero img {
+	max-width: 40%;
+	min-width: 500px;
+	object-fit: cover;
+}
+
+#section-one {
+	text-align: center;
+	padding: 100px 0;
+}
+
+.container {
+	display: flex;
+	justify-content: center;
+	gap: 52px;
+	flex-wrap: wrap;
+}
+.items {
+	max-width: 200px;
+}
+
+#information-header {
+	font-size: 36px;
+	color: #1f2937;
+	font-weight: 900;
+	margin-bottom: 50px;
+}
+
+.items img {
+	width: 200px;
+	height: 200px;
+}
+
+#section-two {
+	display: flex;
+	background-color: #e5e7eb;
+	justify-content: center;
+	align-items: center;
+	padding: 100px;
+}
+
+.quote-container {
+	display: flex;
+	flex-direction: column;
+	max-width: 800px;
+}
+
+.quote {
+	font-size: 36px;
+	color: #1f2937;
+	font-weight: 300;
+	font-style: italic;
+}
+
+.quote-author {
+	display: flex;
+	justify-content: right;
+}
+
+#section-three {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.action-container {
+	display: flex;
+	background-color: #3882f6;
+	color: #e5e7eb;
+	margin: 100px;
+	padding: 40px;
+	width: 900px;
+	justify-content: space-around;
+	align-items: center;
+	border-radius: 10px;
+}
+
+.action-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.action-text1 {
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.action-container button {
+	width: 100px;
+	height: 30px;
+	border-radius: 7px;
+	background-color: #3882f6;
+	color: #e5e7eb;
+	font-size: 12px;
+	font-weight: bold;
+	border: 2px solid #e5e7eb;
+	flex-shrink: 0;
+}
+
+#footer {
+	display: flex;
+	justify-content: center;
+	color: #e5e7eb;
+	padding: 35px 0;
+}
